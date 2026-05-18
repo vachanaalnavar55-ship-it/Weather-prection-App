@@ -1,0 +1,1545 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://dartpad.dev/
+Subject: DartPad
+Date: Mon, 18 May 2026 20:12:59 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----"
+
+
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/html
+Content-ID: <frame-A7B3420B0CED06B553DB5F444CCC00F3@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://dartpad.dev/
+
+<!DOCTYPE html><html lang=3D"en-US"><head><meta http-equiv=3D"Content-Type"=
+ content=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"te=
+xt/css" href=3D"cid:css-43585995-4f11-405c-a8de-5ad236352a17@mhtml.blink" /=
+><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-12d6b0aa-5e55-4=
+a37-9522-4ceba4a0f991@mhtml.blink" />
+  <base href=3D"https://dartpad.dev/">
+
+ =20
+  <meta content=3D"IE=3DEdge" http-equiv=3D"X-UA-Compatible">
+  <meta name=3D"description" content=3D"An online Dart editor with support =
+for console and Flutter apps.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name=3D"mobile-web-app-capable" content=3D"yes">
+  <meta name=3D"apple-mobile-web-app-status-bar-style" content=3D"black">
+  <meta name=3D"apple-mobile-web-app-title" content=3D"DartPad">
+  <link rel=3D"apple-touch-icon" href=3D"https://dartpad.dev/icons/Icon-192=
+.png">
+
+  <!-- Favicon -->
+  <link rel=3D"icon" type=3D"image/png" href=3D"https://dartpad.dev/favicon=
+.png">
+
+  <link rel=3D"preconnect" href=3D"https://www.gstatic.com/">
+  <title>DartPad</title>
+  <link rel=3D"manifest" href=3D"https://dartpad.dev/manifest.json">
+
+  <link href=3D"https://fonts.googleapis.com/css2?family=3DRoboto&amp;famil=
+y=3DRoboto+Mono&amp;display=3Dswap" rel=3D"stylesheet">
+  <link href=3D"https://dartpad.dev/codemirror/codemirror.css" rel=3D"style=
+sheet">
+  <link href=3D"https://dartpad.dev/styles/cm-dartpad-dark.css" rel=3D"styl=
+esheet" media=3D"screen">
+  <link href=3D"https://dartpad.dev/styles/cm-dartpad-light.css" rel=3D"sty=
+lesheet" media=3D"screen">
+  <link href=3D"https://www.gstatic.com/glue/cookienotificationbar/cookieno=
+tificationbar.min.css" rel=3D"stylesheet">
+ =20
+ =20
+
+ =20
+<meta name=3D"generator" content=3D"Flutter"><meta flt-viewport=3D"" name=
+=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.0, maximum=
+-scale=3D1.0, user-scalable=3Dno"><meta id=3D"flutterweb-theme" name=3D"the=
+me-color" content=3D"rgba(0,0,0,0.0)"></head>
+
+<body flt-embedding=3D"full-page" flt-renderer=3D"skwasm" flt-build-mode=3D=
+"release" spellcheck=3D"false" style=3D"position: fixed; inset: 0px; overfl=
+ow: hidden; padding: 0px; margin: 0px; user-select: none; touch-action: non=
+e;"><flt-semantics-placeholder role=3D"button" aria-live=3D"polite" tabinde=
+x=3D"0" aria-label=3D"Enable accessibility" style=3D"position: absolute; le=
+ft: -1px; top: -1px; width: 1px; height: 1px;"></flt-semantics-placeholder>
+ =20
+
+  <div class=3D"glue-footer"></div>
+  <button aria-hidden=3D"true" class=3D"glue-footer__link glue-cookie-notif=
+ication-bar-control">Cookies management controls</button>
+ =20
+
+
+
+<p aria-hidden=3D"true" style=3D"position: fixed; bottom: 100%; visibility:=
+ hidden; opacity: 0; pointer-events: none; width: auto; height: auto; white=
+-space: nowrap; line-height: 9999px; letter-spacing: 9999px; word-spacing: =
+9999px; margin: 0px 0px 9999px;">flutter typography measurement</p><flt-ann=
+ouncement-host><flt-announcement-polite aria-live=3D"polite" style=3D"posit=
+ion: fixed; overflow: hidden; transform: translate(-99999px, -99999px); wid=
+th: 1px; height: 1px;"></flt-announcement-polite><flt-announcement-assertiv=
+e aria-live=3D"assertive" style=3D"position: fixed; overflow: hidden; trans=
+form: translate(-99999px, -99999px); width: 1px; height: 1px;"></flt-announ=
+cement-assertive></flt-announcement-host><flt-image-picker-inputs id=3D"__i=
+mage_picker_web-file-input"></flt-image-picker-inputs><flutter-view flt-vie=
+w-id=3D"0" tabindex=3D"0" style=3D"position: absolute; inset: 0px; width: 1=
+536px; height: 729.6px;"><flt-glass-pane><template shadowmode=3D"open"><flt=
+-scene-host style=3D"pointer-events: none;"><flt-scene><flt-canvas-containe=
+r><canvas aria-hidden=3D"true" width=3D"1920" height=3D"912" style=3D"posit=
+ion: absolute; width: 1536px; height: 729.6px;"></canvas></flt-canvas-conta=
+iner><flt-clip style=3D"width: 100%; height: 100%; transform-origin: 0px 0p=
+x 0px; position: absolute; clip-path: rect(0px 1536px 729.6px 0px); transfo=
+rm: none;"><flt-platform-view-slot style=3D"pointer-events: auto; width: 74=
+8px; height: 537.6px; position: absolute; transform-origin: 0px 0px 0px; tr=
+ansform: matrix(1, 0, 0, 1, 8, 64); opacity: 1;"><slot name=3D"flt-pv-slot-=
+0"></slot></flt-platform-view-slot></flt-clip><flt-clip style=3D"width: 100=
+%; height: 100%; transform-origin: 0px 0px 0px; position: absolute; clip-pa=
+th: rect(0px 1536px 729.6px 0px); transform: none;"><flt-platform-view-slot=
+ style=3D"pointer-events: auto; width: 36px; height: 32px; position: absolu=
+te; transform-origin: 0px 0px 0px; transform: matrix(1, 0, 0, 1, 422.108, 7=
+2); opacity: 1;"><slot name=3D"flt-pv-slot-1"></slot></flt-platform-view-sl=
+ot></flt-clip><flt-clip style=3D"width: 100%; height: 100%; transform-origi=
+n: 0px 0px 0px; position: absolute; clip-path: rect(0px 1536px 729.6px 0px)=
+; transform: none;"><flt-platform-view-slot style=3D"pointer-events: auto; =
+width: 32px; height: 32px; position: absolute; transform-origin: 0px 0px 0p=
+x; transform: matrix(1, 0, 0, 1, 466.108, 72); opacity: 1;"><slot name=3D"f=
+lt-pv-slot-2"></slot></flt-platform-view-slot></flt-clip><flt-clip style=3D=
+"width: 100%; height: 100%; transform-origin: 0px 0px 0px; position: absolu=
+te; clip-path: rect(0px 1536px 729.6px 0px); transform: none;"><flt-platfor=
+m-view-slot style=3D"pointer-events: auto; width: 32px; height: 32px; posit=
+ion: absolute; transform-origin: 0px 0px 0px; transform: matrix(1, 0, 0, 1,=
+ 506.108, 72); opacity: 1;"><slot name=3D"flt-pv-slot-3"></slot></flt-platf=
+orm-view-slot></flt-clip><flt-clip style=3D"width: 100%; height: 100%; tran=
+sform-origin: 0px 0px 0px; position: absolute; clip-path: rect(0px 1536px 7=
+29.6px 0px); transform: none;"><flt-platform-view-slot style=3D"pointer-eve=
+nts: auto; width: 93.5297px; height: 32px; position: absolute; transform-or=
+igin: 0px 0px 0px; transform: matrix(1, 0, 0, 1, 554.108, 72); opacity: 1;"=
+><slot name=3D"flt-pv-slot-6"></slot></flt-platform-view-slot></flt-clip><f=
+lt-clip style=3D"width: 100%; height: 100%; transform-origin: 0px 0px 0px; =
+position: absolute; clip-path: rect(0px 1536px 729.6px 0px); transform: non=
+e;"><flt-platform-view-slot style=3D"pointer-events: auto; width: 76.3625px=
+; height: 32px; position: absolute; transform-origin: 0px 0px 0px; transfor=
+m: matrix(1, 0, 0, 1, 663.638, 72); opacity: 1;"><slot name=3D"flt-pv-slot-=
+4"></slot></flt-platform-view-slot></flt-clip><flt-clip style=3D"width: 100=
+%; height: 100%; transform-origin: 0px 0px 0px; position: absolute; clip-pa=
+th: rect(0px 1536px 729.6px 0px); transform: none;"><flt-platform-view-slot=
+ style=3D"pointer-events: auto; width: 748px; height: 609.6px; position: ab=
+solute; transform-origin: 0px 0px 0px; transform: matrix(1, 0, 0, 1, 780, 6=
+4); opacity: 1;"><slot name=3D"flt-pv-slot-5"></slot></flt-platform-view-sl=
+ot></flt-clip><flt-clip style=3D"width: 100%; height: 100%; transform-origi=
+n: 0px 0px 0px; position: absolute; clip-path: rect(0px 1536px 729.6px 0px)=
+; transform: none;"><flt-clip style=3D"width: 100%; height: 100%; transform=
+-origin: 0px 0px 0px; position: absolute; clip-path: path(&quot;M 0 108 L 0=
+ 4 Q 0 3.80349 0.0192611 3.60793 Q 0.0385222 3.41237 0.0768589 3.21964 Q 0.=
+115196 3.02691 0.172239 2.83886 Q 0.229282 2.65082 0.304482 2.46927 Q 0.379=
+682 2.28772 0.472315 2.11441 Q 0.564948 1.94111 0.674122 1.77772 Q 0.783295=
+ 1.61433 0.907958 1.46243 Q 1.03262 1.31052 1.17157 1.17157 Q 1.31052 1.032=
+62 1.46243 0.907958 Q 1.61433 0.783295 1.77772 0.674122 Q 1.94111 0.564948 =
+2.11441 0.472315 Q 2.28772 0.379682 2.46927 0.304482 Q 2.65082 0.229282 2.8=
+3886 0.172239 Q 3.02691 0.115196 3.21964 0.0768589 Q 3.41237 0.0385222 3.60=
+793 0.0192611 Q 3.80349 0 4 0 L 162.394 0 Q 162.59 0 162.786 0.0192611 Q 16=
+2.981 0.0385222 163.174 0.0768589 Q 163.367 0.115196 163.555 0.172239 Q 163=
+.743 0.229282 163.924 0.304482 Q 164.106 0.379682 164.279 0.472315 Q 164.45=
+3 0.564948 164.616 0.674122 Q 164.779 0.783295 164.931 0.907958 Q 165.083 1=
+.03262 165.222 1.17157 Q 165.361 1.31052 165.486 1.46243 Q 165.61 1.61433 1=
+65.72 1.77772 Q 165.829 1.94111 165.921 2.11441 Q 166.014 2.28772 166.089 2=
+.46927 Q 166.164 2.65082 166.222 2.83886 Q 166.279 3.02691 166.317 3.21964 =
+Q 166.355 3.41237 166.374 3.60793 Q 166.394 3.80349 166.394 4 L 166.394 108=
+ Q 166.394 108.197 166.374 108.392 Q 166.355 108.588 166.317 108.78 Q 166.2=
+79 108.973 166.222 109.161 Q 166.164 109.349 166.089 109.531 Q 166.014 109.=
+712 165.921 109.886 Q 165.829 110.059 165.72 110.222 Q 165.61 110.386 165.4=
+86 110.538 Q 165.361 110.689 165.222 110.828 Q 165.083 110.967 164.931 111.=
+092 Q 164.779 111.217 164.616 111.326 Q 164.453 111.435 164.279 111.528 Q 1=
+64.106 111.62 163.924 111.696 Q 163.743 111.771 163.555 111.828 Q 163.367 1=
+11.885 163.174 111.923 Q 162.981 111.961 162.786 111.981 Q 162.59 112 162.3=
+94 112 L 4 112 Q 3.80349 112 3.60793 111.981 Q 3.41237 111.961 3.21964 111.=
+923 Q 3.02691 111.885 2.83886 111.828 Q 2.65082 111.771 2.46927 111.696 Q 2=
+.28772 111.62 2.11441 111.528 Q 1.94111 111.435 1.77772 111.326 Q 1.61433 1=
+11.217 1.46243 111.092 Q 1.31052 110.967 1.17157 110.828 Q 1.03262 110.689 =
+0.907958 110.538 Q 0.783295 110.386 0.674122 110.222 Q 0.564948 110.059 0.4=
+72315 109.886 Q 0.379682 109.712 0.304482 109.531 Q 0.229282 109.349 0.1722=
+39 109.161 Q 0.115196 108.973 0.0768589 108.78 Q 0.0385222 108.588 0.019261=
+1 108.392 Q 0 108.197 0 108 Z&quot;); transform: matrix(1, 0, 0, 1, 1369.61=
+, 48);"><flt-platform-view-slot style=3D"pointer-events: auto; width: 166.3=
+94px; height: 48px; position: absolute; transform-origin: 0px 0px 0px; tran=
+sform: matrix(1, 0, 0, 1, 0, 8); opacity: 1;"><slot name=3D"flt-pv-slot-9">=
+</slot></flt-platform-view-slot></flt-clip></flt-clip><flt-clip style=3D"wi=
+dth: 100%; height: 100%; transform-origin: 0px 0px 0px; position: absolute;=
+ clip-path: rect(0px 1536px 729.6px 0px); transform: none;"><flt-clip style=
+=3D"width: 100%; height: 100%; transform-origin: 0px 0px 0px; position: abs=
+olute; clip-path: path(&quot;M 0 108 L 0 4 Q 0 3.80349 0.0192611 3.60793 Q =
+0.0385222 3.41237 0.0768589 3.21964 Q 0.115196 3.02691 0.172239 2.83886 Q 0=
+.229282 2.65082 0.304482 2.46927 Q 0.379682 2.28772 0.472315 2.11441 Q 0.56=
+4948 1.94111 0.674122 1.77772 Q 0.783295 1.61433 0.907958 1.46243 Q 1.03262=
+ 1.31052 1.17157 1.17157 Q 1.31052 1.03262 1.46243 0.907958 Q 1.61433 0.783=
+295 1.77772 0.674122 Q 1.94111 0.564948 2.11441 0.472315 Q 2.28772 0.379682=
+ 2.46927 0.304482 Q 2.65082 0.229282 2.83886 0.172239 Q 3.02691 0.115196 3.=
+21964 0.0768589 Q 3.41237 0.0385222 3.60793 0.0192611 Q 3.80349 0 4 0 L 162=
+.394 0 Q 162.59 0 162.786 0.0192611 Q 162.981 0.0385222 163.174 0.0768589 Q=
+ 163.367 0.115196 163.555 0.172239 Q 163.743 0.229282 163.924 0.304482 Q 16=
+4.106 0.379682 164.279 0.472315 Q 164.453 0.564948 164.616 0.674122 Q 164.7=
+79 0.783295 164.931 0.907958 Q 165.083 1.03262 165.222 1.17157 Q 165.361 1.=
+31052 165.486 1.46243 Q 165.61 1.61433 165.72 1.77772 Q 165.829 1.94111 165=
+.921 2.11441 Q 166.014 2.28772 166.089 2.46927 Q 166.164 2.65082 166.222 2.=
+83886 Q 166.279 3.02691 166.317 3.21964 Q 166.355 3.41237 166.374 3.60793 Q=
+ 166.394 3.80349 166.394 4 L 166.394 108 Q 166.394 108.197 166.374 108.392 =
+Q 166.355 108.588 166.317 108.78 Q 166.279 108.973 166.222 109.161 Q 166.16=
+4 109.349 166.089 109.531 Q 166.014 109.712 165.921 109.886 Q 165.829 110.0=
+59 165.72 110.222 Q 165.61 110.386 165.486 110.538 Q 165.361 110.689 165.22=
+2 110.828 Q 165.083 110.967 164.931 111.092 Q 164.779 111.217 164.616 111.3=
+26 Q 164.453 111.435 164.279 111.528 Q 164.106 111.62 163.924 111.696 Q 163=
+.743 111.771 163.555 111.828 Q 163.367 111.885 163.174 111.923 Q 162.981 11=
+1.961 162.786 111.981 Q 162.59 112 162.394 112 L 4 112 Q 3.80349 112 3.6079=
+3 111.981 Q 3.41237 111.961 3.21964 111.923 Q 3.02691 111.885 2.83886 111.8=
+28 Q 2.65082 111.771 2.46927 111.696 Q 2.28772 111.62 2.11441 111.528 Q 1.9=
+4111 111.435 1.77772 111.326 Q 1.61433 111.217 1.46243 111.092 Q 1.31052 11=
+0.967 1.17157 110.828 Q 1.03262 110.689 0.907958 110.538 Q 0.783295 110.386=
+ 0.674122 110.222 Q 0.564948 110.059 0.472315 109.886 Q 0.379682 109.712 0.=
+304482 109.531 Q 0.229282 109.349 0.172239 109.161 Q 0.115196 108.973 0.076=
+8589 108.78 Q 0.0385222 108.588 0.0192611 108.392 Q 0 108.197 0 108 Z&quot;=
+); transform: matrix(1, 0, 0, 1, 1369.61, 48);"><flt-platform-view-slot sty=
+le=3D"pointer-events: auto; width: 166.394px; height: 48px; position: absol=
+ute; transform-origin: 0px 0px 0px; transform: matrix(1, 0, 0, 1, 0, 56); o=
+pacity: 1;"><slot name=3D"flt-pv-slot-10"></slot></flt-platform-view-slot><=
+/flt-clip></flt-clip><flt-canvas-container><canvas aria-hidden=3D"true" wid=
+th=3D"1920" height=3D"912" style=3D"position: absolute; width: 1536px; heig=
+ht: 729.6px;"></canvas></flt-canvas-container></flt-scene></flt-scene-host>=
+</template><flt-platform-view id=3D"flt-pv-0" slot=3D"flt-pv-slot-0" aria-h=
+idden=3D"true"><div style=3D"width: 100%; height: 100%;"><div class=3D"Code=
+Mirror cm-s-darkpad CodeMirror-wrap CodeMirror-simplescroll" translate=3D"n=
+o" style=3D"clip-path: inset(0px);"><div style=3D"overflow: hidden; positio=
+n: relative; width: 3px; height: 0px; top: 280px; left: 117.025px;"><textar=
+ea autocorrect=3D"off" autocapitalize=3D"off" spellcheck=3D"false" tabindex=
+=3D"0" style=3D"position: absolute; bottom: -1em; padding: 0px; width: 1000=
+px; height: 1em; min-height: 1em; outline: none;"></textarea></div><div cla=
+ss=3D"CodeMirror-simplescroll-horizontal" cm-not-content=3D"true" style=3D"=
+display: none;"><div></div></div><div class=3D"CodeMirror-simplescroll-vert=
+ical" cm-not-content=3D"true" style=3D"display: block; bottom: 0px;"><div s=
+tyle=3D"height: 346.16px; top: 0px;"></div></div><div class=3D"CodeMirror-s=
+crollbar-filler" cm-not-content=3D"true"></div><div class=3D"CodeMirror-gut=
+ter-filler" cm-not-content=3D"true"></div><div class=3D"CodeMirror-scroll" =
+tabindex=3D"-1"><div class=3D"CodeMirror-sizer" style=3D"margin-left: 29px;=
+ padding-right: 9px; padding-bottom: 0px; margin-bottom: -15px; border-righ=
+t-width: 35px; min-height: 854px;"><div style=3D"position: relative; top: 0=
+px;"><div class=3D"CodeMirror-lines" role=3D"presentation"><div role=3D"pre=
+sentation" style=3D"position: relative; outline: none;"><div class=3D"CodeM=
+irror-measure"><span><span>=E2=80=8B</span>x</span></div><div class=3D"Code=
+Mirror-measure"></div><div style=3D"position: relative; z-index: 1;"></div>=
+<div class=3D"CodeMirror-cursors" style=3D""><div class=3D"CodeMirror-curso=
+r" style=3D"left: 88.025px; top: 276px; height: 15.64px;">&nbsp;</div></div=
+><div class=3D"CodeMirror-code" role=3D"presentation" style=3D""><div style=
+=3D"position: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidd=
+en=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber Code=
+Mirror-gutter-elt" style=3D"left: 0px; width: 21px;">1</div></div><pre clas=
+s=3D" CodeMirror-line " role=3D"presentation"><span role=3D"presentation" s=
+tyle=3D"padding-right: 0.1px;"><span class=3D"cm-keyword">import</span> <sp=
+an class=3D"cm-string">'package:flutter/material.dart'</span>;</span></pre>=
+</div><div style=3D"position: relative;"><div class=3D"CodeMirror-gutter-wr=
+apper" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirror=
+-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">2</div=
+></div><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=3D=
+"presentation" style=3D"padding-right: 0.1px;"><span cm-text=3D"">=E2=80=8B=
+</span></span></pre></div><div style=3D"position: relative;"><div class=3D"=
+CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><div=
+ class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; =
+width: 21px;">3</div></div><pre class=3D" CodeMirror-line " role=3D"present=
+ation"><span role=3D"presentation" style=3D"padding-right: 0.1px;"><span cl=
+ass=3D"cm-builtin">void</span> <span class=3D"cm-variable">main</span>() {<=
+/span></pre></div><div style=3D"position: relative;"><div class=3D"CodeMirr=
+or-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><div class=
+=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; width:=
+ 21px;">4</div></div><pre class=3D" CodeMirror-line " role=3D"presentation"=
+><span role=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp;<span c=
+lass=3D"cm-variable">runApp</span>(<span class=3D"cm-variable-2">WeatherApp=
+</span>());</span></pre></div><div style=3D"position: relative;"><div class=
+=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;">=
+<div class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0=
+px; width: 21px;">5</div></div><pre class=3D" CodeMirror-line " role=3D"pre=
+sentation"><span role=3D"presentation" style=3D"padding-right: 0.1px;">}</s=
+pan></pre></div><div style=3D"position: relative;"><div class=3D"CodeMirror=
+-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"=
+CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21p=
+x;">6</div></div><pre class=3D" CodeMirror-line " role=3D"presentation"><sp=
+an role=3D"presentation" style=3D"padding-right: 0.1px;"><span cm-text=3D""=
+>=E2=80=8B</span></span></pre></div><div style=3D"position: relative;"><div=
+ class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -2=
+9px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"l=
+eft: 0px; width: 21px;">7</div></div><pre class=3D" CodeMirror-line " role=
+=3D"presentation"><span role=3D"presentation" style=3D"padding-right: 0.1px=
+;"><span class=3D"cm-keyword">class</span> <span class=3D"cm-variable-2">We=
+atherApp</span> <span class=3D"cm-keyword">extends</span> <span class=3D"cm=
+-variable-2">StatelessWidget</span> {</span></pre></div><div style=3D"posit=
+ion: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"tru=
+e" style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gu=
+tter-elt" style=3D"left: 0px; width: 21px;">8</div></div><pre class=3D" Cod=
+eMirror-line " role=3D"presentation"><span role=3D"presentation" style=3D"p=
+adding-right: 0.1px;"> &nbsp;<span class=3D"cm-meta">@override</span></span=
+></pre></div><div style=3D"position: relative;"><div class=3D"CodeMirror-gu=
+tter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"Cod=
+eMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;"=
+>9</div></div><pre class=3D" CodeMirror-line " role=3D"presentation"><span =
+role=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp;<span class=3D=
+"cm-variable-2">Widget</span> <span class=3D"cm-variable">build</span>(<spa=
+n class=3D"cm-variable-2">BuildContext</span> <span class=3D"cm-variable">c=
+ontext</span>) {</span></pre></div><div style=3D"position: relative;"><div =
+class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29=
+px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"le=
+ft: 0px; width: 21px;">10</div></div><pre class=3D" CodeMirror-line " role=
+=3D"presentation"><span role=3D"presentation" style=3D"padding-right: 0.1px=
+;"> &nbsp; &nbsp;<span class=3D"cm-keyword">return</span> <span class=3D"cm=
+-variable-2">MaterialApp</span>(</span></pre></div><div style=3D"position: =
+relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" st=
+yle=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutter-=
+elt" style=3D"left: 0px; width: 21px;">11</div></div><pre class=3D" CodeMir=
+ror-line " role=3D"presentation"><span role=3D"presentation" style=3D"paddi=
+ng-right: 0.1px;"> &nbsp; &nbsp; &nbsp;<span class=3D"cm-variable">debugSho=
+wCheckedModeBanner</span>: <span class=3D"cm-atom">false</span>,</span></pr=
+e></div><div style=3D"position: relative;"><div class=3D"CodeMirror-gutter-=
+wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirr=
+or-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">12</=
+div></div><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=
+=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp;<spa=
+n class=3D"cm-variable">home</span>: <span class=3D"cm-variable-2">Scaffold=
+</span>(</span></pre></div><div style=3D"position: relative;"><div class=3D=
+"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><di=
+v class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px;=
+ width: 21px;">13</div></div><pre class=3D" CodeMirror-line " role=3D"prese=
+ntation"><span role=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp=
+; &nbsp; &nbsp; &nbsp;<span class=3D"cm-variable">backgroundColor</span>: <=
+span class=3D"cm-variable-2">Colors</span>.<span class=3D"cm-variable">blue=
+</span>,</span></pre></div><div style=3D"position: relative;"><div class=3D=
+"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><di=
+v class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px;=
+ width: 21px;">14</div></div><pre class=3D" CodeMirror-line " role=3D"prese=
+ntation"><span role=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp=
+; &nbsp; &nbsp; &nbsp;<span class=3D"cm-variable">appBar</span>: <span clas=
+s=3D"cm-variable-2">AppBar</span>(</span></pre></div><div style=3D"position=
+: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" =
+style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutte=
+r-elt" style=3D"left: 0px; width: 21px;">15</div></div><pre class=3D" CodeM=
+irror-line " role=3D"presentation"><span role=3D"presentation" style=3D"pad=
+ding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span class=3D"cm-va=
+riable">title</span>: <span class=3D"cm-variable-2">Text</span>(<span class=
+=3D"cm-string">"Weather App"</span>),</span></pre></div><div style=3D"posit=
+ion: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"tru=
+e" style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gu=
+tter-elt" style=3D"left: 0px; width: 21px;">16</div></div><pre class=3D" Co=
+deMirror-line " role=3D"presentation"><span role=3D"presentation" style=3D"=
+padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span class=3D"cm=
+-variable">backgroundColor</span>: <span class=3D"cm-variable-2">Colors</sp=
+an>.<span class=3D"cm-variable">blue</span>,</span></pre></div><div style=
+=3D"position: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidd=
+en=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber Code=
+Mirror-gutter-elt" style=3D"left: 0px; width: 21px;">17</div></div><pre cla=
+ss=3D" CodeMirror-line " role=3D"presentation"><span role=3D"presentation" =
+style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp;  ),</span></pre></div=
+><div style=3D"position: relative;"><div class=3D"CodeMirror-gutter-wrapper=
+" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirror-line=
+number CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">18</div></d=
+iv><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=3D"pre=
+sentation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp;<spa=
+n class=3D"cm-variable">body</span>: <span class=3D"cm-variable-2">Center</=
+span>(</span></pre></div><div style=3D"position: relative;"><div class=3D"C=
+odeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><div =
+class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; w=
+idth: 21px;">19</div></div><pre class=3D" CodeMirror-line " role=3D"present=
+ation"><span role=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp; =
+&nbsp; &nbsp; &nbsp; &nbsp;<span class=3D"cm-variable">child</span>: <span =
+class=3D"cm-variable-2">Column</span>(</span></pre></div><div style=3D"posi=
+tion: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"tr=
+ue" style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-g=
+utter-elt" style=3D"left: 0px; width: 21px;">20</div></div><pre class=3D" C=
+odeMirror-line " role=3D"presentation"><span role=3D"presentation" style=3D=
+"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span cla=
+ss=3D"cm-variable">mainAxisAlignment</span>: <span class=3D"cm-variable-2">=
+MainAxisAlignment</span>.<span class=3D"cm-variable">center</span>,</span><=
+/pre></div><div style=3D"position: relative;"><div class=3D"CodeMirror-gutt=
+er-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeM=
+irror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">2=
+1</div></div><pre class=3D" CodeMirror-line " role=3D"presentation"><span r=
+ole=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; =
+&nbsp; &nbsp; &nbsp;<span class=3D"cm-variable">children</span>: [</span></=
+pre></div><div style=3D"position: relative;"><div class=3D"CodeMirror-gutte=
+r-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeMi=
+rror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">22=
+</div></div><pre class=3D" CodeMirror-line " role=3D"presentation"><span ro=
+le=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &=
+nbsp; &nbsp; &nbsp; &nbsp;<span class=3D"cm-variable-2">Icon</span>(<span c=
+lass=3D"cm-variable-2">Icons</span>.<span class=3D"cm-variable">cloud</span=
+>, <span class=3D"cm-variable">size</span>: <span class=3D"cm-number">100</=
+span>, <span class=3D"cm-variable">color</span>: <span class=3D"cm-variable=
+-2">Colors</span>.<span class=3D"cm-variable">white</span>),</span></pre></=
+div><div style=3D"position: relative;"><div class=3D"CodeMirror-gutter-wrap=
+per" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirror-l=
+inenumber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">23</div>=
+</div><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=3D"=
+presentation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; =
+&nbsp; &nbsp; &nbsp;<span class=3D"cm-variable-2">Text</span>(</span></pre>=
+</div><div style=3D"position: relative;"><div class=3D"CodeMirror-gutter-wr=
+apper" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirror=
+-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">24</di=
+v></div><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=
+=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nb=
+sp; &nbsp; &nbsp; &nbsp; &nbsp;<span class=3D"cm-string">"28=C2=B0C"</span>=
+,</span></pre></div><div style=3D"position: relative;"><div class=3D"CodeMi=
+rror-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><div class=
+=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; width:=
+ 21px;">25</div></div><pre class=3D" CodeMirror-line " role=3D"presentation=
+"><span role=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp=
+; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span class=3D"cm-variable">styl=
+e</span>: <span class=3D"cm-variable-2">TextStyle</span>(</span></pre></div=
+><div style=3D"position: relative;"><div class=3D"CodeMirror-gutter-wrapper=
+" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirror-line=
+number CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">26</div></d=
+iv><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=3D"pre=
+sentation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nb=
+sp; &nbsp; &nbsp; &nbsp; &nbsp;<span class=3D"cm-variable">fontSize</span>:=
+ <span class=3D"cm-number">50</span>,</span></pre></div><div style=3D"posit=
+ion: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"tru=
+e" style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gu=
+tter-elt" style=3D"left: 0px; width: 21px;">27</div></div><pre class=3D" Co=
+deMirror-line " role=3D"presentation"><span role=3D"presentation" style=3D"=
+padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &n=
+bsp; &nbsp;<span class=3D"cm-variable">color</span>: <span class=3D"cm-vari=
+able-2">Colors</span>.<span class=3D"cm-variable">white</span>,</span></pre=
+></div><div style=3D"position: relative;"><div class=3D"CodeMirror-gutter-w=
+rapper" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirro=
+r-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">28</d=
+iv></div><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=
+=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nb=
+sp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span class=3D"cm-variable">fontWeigh=
+t</span>: <span class=3D"cm-variable-2">FontWeight</span>.<span class=3D"cm=
+-variable">bold</span>,</span></pre></div><div style=3D"position: relative;=
+"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"le=
+ft: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" styl=
+e=3D"left: 0px; width: 21px;">29</div></div><pre class=3D" CodeMirror-line =
+" role=3D"presentation"><span role=3D"presentation" style=3D"padding-right:=
+ 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  ),</span></pre>=
+</div><div style=3D"position: relative;"><div class=3D"CodeMirror-gutter-wr=
+apper" aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirror=
+-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">30</di=
+v></div><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=
+=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nb=
+sp; &nbsp; &nbsp;  ),</span></pre></div><div style=3D"position: relative;">=
+<div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"left=
+: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=
+=3D"left: 0px; width: 21px;">31</div></div><pre class=3D" CodeMirror-line "=
+ role=3D"presentation"><span role=3D"presentation" style=3D"padding-right: =
+0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span class=3D"cm-=
+variable-2">Text</span>(</span></pre></div><div style=3D"position: relative=
+;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"l=
+eft: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" sty=
+le=3D"left: 0px; width: 21px;">32</div></div><pre class=3D" CodeMirror-line=
+ " role=3D"presentation"><span role=3D"presentation" style=3D"padding-right=
+: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span cla=
+ss=3D"cm-string">"Bangalore"</span>,</span></pre></div><div style=3D"positi=
+on: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true=
+" style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gut=
+ter-elt" style=3D"left: 0px; width: 21px;">33</div></div><pre class=3D" Cod=
+eMirror-line " role=3D"presentation"><span role=3D"presentation" style=3D"p=
+adding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nb=
+sp;<span class=3D"cm-variable">style</span>: <span class=3D"cm-variable-2">=
+TextStyle</span>(<span class=3D"cm-variable">fontSize</span>: <span class=
+=3D"cm-number">30</span>, <span class=3D"cm-variable">color</span>: <span c=
+lass=3D"cm-variable-2">Colors</span>.<span class=3D"cm-variable">white</spa=
+n>),</span></pre></div><div style=3D"position: relative;"><div class=3D"Cod=
+eMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><div cl=
+ass=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; wid=
+th: 21px;">34</div></div><pre class=3D" CodeMirror-line " role=3D"presentat=
+ion"><span role=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp; &n=
+bsp; &nbsp; &nbsp; &nbsp; &nbsp;  ),</span></pre></div><div style=3D"positi=
+on: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true=
+" style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gut=
+ter-elt" style=3D"left: 0px; width: 21px;">35</div></div><pre class=3D" Cod=
+eMirror-line " role=3D"presentation"><span role=3D"presentation" style=3D"p=
+adding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<spa=
+n class=3D"cm-variable-2">Text</span>(</span></pre></div><div style=3D"posi=
+tion: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"tr=
+ue" style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-g=
+utter-elt" style=3D"left: 0px; width: 21px;">36</div></div><pre class=3D" C=
+odeMirror-line " role=3D"presentation"><span role=3D"presentation" style=3D=
+"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &=
+nbsp;<span class=3D"cm-string">"Cloudy Weather"</span>,</span></pre></div><=
+div style=3D"position: relative;"><div class=3D"CodeMirror-gutter-wrapper" =
+aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirror-linenu=
+mber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">37</div></div=
+><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=3D"prese=
+ntation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp=
+; &nbsp; &nbsp; &nbsp;<span class=3D"cm-variable">style</span>: <span class=
+=3D"cm-variable-2">TextStyle</span>(<span class=3D"cm-variable">fontSize</s=
+pan>: <span class=3D"cm-number">20</span>, <span class=3D"cm-variable">colo=
+r</span>: <span class=3D"cm-variable-2">Colors</span>.<span class=3D"cm-var=
+iable">white70</span>),</span></pre></div><div style=3D"position: relative;=
+"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"le=
+ft: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" styl=
+e=3D"left: 0px; width: 21px;">38</div></div><pre class=3D" CodeMirror-line =
+" role=3D"presentation"><span role=3D"presentation" style=3D"padding-right:=
+ 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  ),</span></pre></div><=
+div style=3D"position: relative;"><div class=3D"CodeMirror-gutter-wrapper" =
+aria-hidden=3D"true" style=3D"left: -29px;"><div class=3D"CodeMirror-linenu=
+mber CodeMirror-gutter-elt" style=3D"left: 0px; width: 21px;">39</div></div=
+><pre class=3D" CodeMirror-line " role=3D"presentation"><span role=3D"prese=
+ntation" style=3D"padding-right: 0.1px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp=
+;  ],</span></pre></div><div style=3D"position: relative;"><div class=3D"Co=
+deMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;"><div c=
+lass=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0px; wi=
+dth: 21px;">40</div></div><pre class=3D" CodeMirror-line " role=3D"presenta=
+tion"><span role=3D"presentation" style=3D"padding-right: 0.1px;"> &nbsp; &=
+nbsp; &nbsp; &nbsp;  ),</span></pre></div><div style=3D"position: relative;=
+"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"le=
+ft: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" styl=
+e=3D"left: 0px; width: 21px;">41</div></div><pre class=3D" CodeMirror-line =
+" role=3D"presentation"><span role=3D"presentation" style=3D"padding-right:=
+ 0.1px;"> &nbsp; &nbsp; &nbsp;  ),</span></pre></div><div style=3D"position=
+: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" =
+style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutte=
+r-elt" style=3D"left: 0px; width: 21px;">42</div></div><pre class=3D" CodeM=
+irror-line " role=3D"presentation"><span role=3D"presentation" style=3D"pad=
+ding-right: 0.1px;"> &nbsp; &nbsp;  ),</span></pre></div><div style=3D"posi=
+tion: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"tr=
+ue" style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-g=
+utter-elt" style=3D"left: 0px; width: 21px;">43</div></div><pre class=3D" C=
+odeMirror-line " role=3D"presentation"><span role=3D"presentation" style=3D=
+"padding-right: 0.1px;"> &nbsp;  );</span></pre></div><div style=3D"positio=
+n: relative;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true"=
+ style=3D"left: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutt=
+er-elt" style=3D"left: 0px; width: 21px;">44</div></div><pre class=3D" Code=
+Mirror-line " role=3D"presentation"><span role=3D"presentation" style=3D"pa=
+dding-right: 0.1px;">  }</span></pre></div><div style=3D"position: relative=
+;"><div class=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"l=
+eft: -29px;"><div class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" sty=
+le=3D"left: 0px; width: 21px;">45</div></div><pre class=3D" CodeMirror-line=
+ " role=3D"presentation"><span role=3D"presentation" style=3D"padding-right=
+: 0.1px;">}</span></pre></div><div style=3D"position: relative;"><div class=
+=3D"CodeMirror-gutter-wrapper" aria-hidden=3D"true" style=3D"left: -29px;">=
+<div class=3D"CodeMirror-linenumber CodeMirror-gutter-elt" style=3D"left: 0=
+px; width: 21px;">46</div></div><pre class=3D" CodeMirror-line " role=3D"pr=
+esentation"><span role=3D"presentation" style=3D"padding-right: 0.1px;"><sp=
+an cm-text=3D"">=E2=80=8B</span></span></pre></div></div></div></div></div>=
+</div><div style=3D"position: absolute; height: 35px; width: 1px; border-bo=
+ttom: 0px solid transparent; top: 854px;"></div><div class=3D"CodeMirror-gu=
+tters" style=3D"left: 0px; height: 889px;"><div class=3D"CodeMirror-gutter =
+CodeMirror-linenumbers" style=3D"width: 29px;"></div></div></div></div></di=
+v></flt-platform-view><flt-platform-view id=3D"flt-pv-1" slot=3D"flt-pv-slo=
+t-1" aria-hidden=3D"true"><div style=3D"width: 100%; height: 100%;"></div><=
+/flt-platform-view><flt-platform-view id=3D"flt-pv-2" slot=3D"flt-pv-slot-2=
+" aria-hidden=3D"true"><div style=3D"width: 100%; height: 100%;"></div></fl=
+t-platform-view><flt-platform-view id=3D"flt-pv-3" slot=3D"flt-pv-slot-3" a=
+ria-hidden=3D"true"><div style=3D"width: 100%; height: 100%;"></div></flt-p=
+latform-view><flt-platform-view id=3D"flt-pv-4" slot=3D"flt-pv-slot-4" aria=
+-hidden=3D"true"><div style=3D"width: 100%; height: 100%;"></div></flt-plat=
+form-view><flt-platform-view id=3D"flt-pv-5" slot=3D"flt-pv-slot-5" aria-hi=
+dden=3D"true"><iframe sandbox=3D"allow-scripts allow-popups allow-popups-to=
+-escape-sandbox" allow=3D"clipboard-write; " src=3D"cid:frame-CD466A4334753=
+D132EB2BBDE186177B8@mhtml.blink" style=3D"border-width: medium; border-styl=
+e: none; border-color: currentcolor; border-image: initial; width: 100%; he=
+ight: 100%; pointer-events: auto;"></iframe></flt-platform-view><flt-platfo=
+rm-view id=3D"flt-pv-6" slot=3D"flt-pv-slot-6" aria-hidden=3D"true"><div st=
+yle=3D"width: 100%; height: 100%;"></div></flt-platform-view><flt-platform-=
+view id=3D"flt-pv-9" slot=3D"flt-pv-slot-9" aria-hidden=3D"true"><div style=
+=3D"width: 100%; height: 100%;"></div></flt-platform-view><flt-platform-vie=
+w id=3D"flt-pv-10" slot=3D"flt-pv-slot-10" aria-hidden=3D"true"><div style=
+=3D"width: 100%; height: 100%;"></div></flt-platform-view></flt-glass-pane>=
+<flt-text-editing-host></flt-text-editing-host><flt-semantics-host style=3D=
+"position: absolute; transform-origin: 0px 0px 0px; transform: scale(0.8);"=
+></flt-semantics-host></flutter-view></body></html>
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.gstatic.com/glue/cookienotificationbar/cookienotificationbar.min.css
+
+@charset "utf-8";
+
+.glue-cookie-notification-bar { box-shadow: rgba(60, 64, 67, 0.3) 0px 2px 3=
+px 0px, rgba(60, 64, 67, 0.15) 0px 6px 10px 4px; background: rgb(255, 255, =
+255); bottom: 0px; box-sizing: border-box; display: grid; font-size: 1rem; =
+gap: 8px; grid-template-columns: auto auto; left: 0px; padding: 8px; positi=
+on: fixed; width: 100%; z-index: 1000; }
+
+.glue-cookie-notification-bar[aria-hidden=3D"true"] { display: none; }
+
+@media (min-width: 600px) {
+  .glue-cookie-notification-bar { grid-template-columns: 1fr auto; justify-=
+items: flex-end; }
+}
+
+@media (min-width: 1024px) {
+  .glue-cookie-notification-bar { grid-template-columns: 1fr auto auto; }
+}
+
+@media (-ms-high-contrast:active), (forced-colors: active) {
+  .glue-cookie-notification-bar { border-top: 1px solid transparent; }
+}
+
+@media print {
+  .glue-cookie-notification-bar { display: none; }
+}
+
+.glue-cookie-notification-bar__text { font-family: "Google Sans Text", Robo=
+to, Arial, Helvetica, sans-serif; font-size: 1.125em; line-height: 1.55556;=
+ font-weight: 400; letter-spacing: normal; place-self: center flex-start; c=
+olor: rgb(95, 99, 104); grid-column: span 2; margin: 0px; padding: 4px 12px=
+; }
+
+[lang=3D"ar"] .glue-cookie-notification-bar__text { font-family: "Google Sa=
+ns Text", "Google Sans Arabic", Roboto, Arial, Helvetica, sans-serif; }
+
+[lang=3D"ja"] .glue-cookie-notification-bar__text { font-family: "Google Sa=
+ns Text", "Google Sans Japanese", "Noto Sans JP", Roboto, Arial, Helvetica,=
+ sans-serif; }
+
+[lang=3D"ko"] .glue-cookie-notification-bar__text { font-family: "Google Sa=
+ns Text", "Google Sans Korean", "Noto Sans KR", Roboto, Arial, Helvetica, s=
+ans-serif; }
+
+[lang=3D"zh-CN"] .glue-cookie-notification-bar__text { font-family: "Google=
+ Sans Text", "Google Sans Simplified Chinese", "Noto Sans SC", Roboto, Aria=
+l, Helvetica, sans-serif; }
+
+[lang=3D"zh-TW"] .glue-cookie-notification-bar__text { font-family: "Google=
+ Sans Text", "Google Sans Traditional Chinese", "Noto Sans TC", Roboto, Ari=
+al, Helvetica, sans-serif; }
+
+@media (min-width: 1024px) {
+  .glue-cookie-notification-bar__text { grid-column: span 1; }
+}
+
+.glue-cookie-notification-bar__text, .glue-cookie-notification-bar__text * =
+{ -webkit-font-smoothing: initial; text-rendering: auto; }
+
+.glue-cookie-notification-bar__more { background: transparent; border-radiu=
+s: 4px; color: rgb(26, 115, 232); display: inline; overflow: hidden; text-d=
+ecoration: underline; transition: background-color 0.2s, color 0.2s; border=
+-bottom: 0px; font-weight: inherit; letter-spacing: inherit; }
+
+.glue-cookie-notification-bar__more:active, .glue-cookie-notification-bar__=
+more:focus, .glue-cookie-notification-bar__more:hover { color: rgb(23, 78, =
+166); }
+
+.glue-cookie-notification-bar__more:visited { color: rgb(104, 29, 168); }
+
+.glue-cookie-notification-bar__more:active, .glue-cookie-notification-bar__=
+more:focus, .glue-cookie-notification-bar__more:hover { cursor: pointer; ou=
+tline: none; }
+
+.glue-cookie-notification-bar__more:hover { background-color: rgba(26, 115,=
+ 232, 0.04); }
+
+.glue-cookie-notification-bar__more:focus { outline: transparent solid 2px;=
+ background-color: rgba(26, 115, 232, 0.12); box-shadow: rgb(26, 115, 232) =
+0px 0px 0px 2px; z-index: 1; }
+
+.glue-cookie-notification-bar__more:active { background-color: rgba(26, 115=
+, 232, 0.1); box-shadow: none; outline: -webkit-focus-ring-color auto 5px; =
+}
+
+.glue-cookie-notification-bar__more img { border: 0px; }
+
+.glue-cookie-notification-bar__accept, .glue-cookie-notification-bar__rejec=
+t { line-height: 1.5; -webkit-font-smoothing: antialiased; text-rendering: =
+optimizelegibility; place-content: center space-around; -webkit-box-align: =
+center; align-items: center; align-self: flex-start; border: 1px solid tran=
+sparent; border-radius: 48px; display: inline-flex; -webkit-box-orient: hor=
+izontal; -webkit-box-direction: normal; flex-flow: row; font-family: "Googl=
+e Sans", Arial, Helvetica, sans-serif; font-weight: 500; letter-spacing: 0.=
+5px; min-height: 48px; min-width: 96px; overflow: hidden; padding: 12px 24p=
+x; text-align: center; text-decoration: none; transition: background-color =
+0.2s, box-shadow 0.2s, color 0.2s; vertical-align: middle; background-color=
+: rgb(26, 115, 232); color: rgb(255, 255, 255); font-size: 1em; cursor: poi=
+nter; margin: auto 0px 0px; max-width: unset; }
+
+[lang=3D"ar"] .glue-cookie-notification-bar__accept, [lang=3D"ar"] .glue-co=
+okie-notification-bar__reject { font-family: "Google Sans", "Google Sans Ar=
+abic", Arial, Helvetica, sans-serif; }
+
+[lang=3D"ja"] .glue-cookie-notification-bar__accept, [lang=3D"ja"] .glue-co=
+okie-notification-bar__reject { font-family: "Google Sans", "Google Sans Ja=
+panese", "Noto Sans JP", Arial, Helvetica, sans-serif; }
+
+[lang=3D"ko"] .glue-cookie-notification-bar__accept, [lang=3D"ko"] .glue-co=
+okie-notification-bar__reject { font-family: "Google Sans", "Google Sans Ko=
+rean", "Noto Sans KR", Arial, Helvetica, sans-serif; }
+
+[lang=3D"zh-CN"] .glue-cookie-notification-bar__accept, [lang=3D"zh-CN"] .g=
+lue-cookie-notification-bar__reject { font-family: "Google Sans", "Google S=
+ans Simplified Chinese", "Noto Sans SC", Arial, Helvetica, sans-serif; }
+
+[lang=3D"zh-TW"] .glue-cookie-notification-bar__accept, [lang=3D"zh-TW"] .g=
+lue-cookie-notification-bar__reject { font-family: "Google Sans", "Google S=
+ans Traditional Chinese", "Noto Sans TC", Arial, Helvetica, sans-serif; }
+
+@media (-ms-high-contrast:active), (forced-colors: active) {
+  .glue-cookie-notification-bar__accept, .glue-cookie-notification-bar__rej=
+ect { transition: none; }
+}
+
+.glue-cookie-notification-bar__accept:focus, .glue-cookie-notification-bar_=
+_reject:focus { outline: transparent solid 2px; transition: none; }
+
+@media (-ms-high-contrast:active), (forced-colors: active) {
+  .glue-cookie-notification-bar__accept, .glue-cookie-notification-bar__rej=
+ect { forced-color-adjust: none; background: buttontext; border-color: butt=
+onface; color: buttonface; }
+  .glue-cookie-notification-bar__accept svg, .glue-cookie-notification-bar_=
+_reject svg { fill: buttonface; }
+}
+
+.glue-cookie-notification-bar__accept:visited, .glue-cookie-notification-ba=
+r__reject:visited { background-color: rgb(26, 115, 232); color: rgb(255, 25=
+5, 255); }
+
+@media (-ms-high-contrast:active), (forced-colors: active) {
+  .glue-cookie-notification-bar__accept:visited, .glue-cookie-notification-=
+bar__reject:visited { forced-color-adjust: none; background: buttontext; bo=
+rder-color: buttonface; color: buttonface; }
+  .glue-cookie-notification-bar__accept:visited svg, .glue-cookie-notificat=
+ion-bar__reject:visited svg { fill: buttonface; }
+}
+
+.glue-cookie-notification-bar__accept:hover, .glue-cookie-notification-bar_=
+_reject:hover { background-color: rgb(24, 90, 188); box-shadow: rgba(60, 64=
+, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px; }
+
+@media (-ms-high-contrast:active), (forced-colors: active) {
+  .glue-cookie-notification-bar__accept:hover, .glue-cookie-notification-ba=
+r__reject:hover { forced-color-adjust: none; background: buttonface; border=
+-color: buttontext; color: buttontext; }
+  .glue-cookie-notification-bar__accept:hover svg, .glue-cookie-notificatio=
+n-bar__reject:hover svg { fill: buttontext; }
+}
+
+.glue-cookie-notification-bar__accept:focus, .glue-cookie-notification-bar_=
+_reject:focus { background-color: rgb(24, 90, 188); border-color: rgb(255, =
+255, 255); box-shadow: rgb(24, 90, 188) 0px 0px 0px 2px; }
+
+@media (-ms-high-contrast:active), (forced-colors: active) {
+  .glue-cookie-notification-bar__accept:focus, .glue-cookie-notification-ba=
+r__reject:focus { forced-color-adjust: none; background: buttonface; border=
+-color: buttontext; color: buttontext; outline: highlight solid 2px; }
+  .glue-cookie-notification-bar__accept:focus svg, .glue-cookie-notificatio=
+n-bar__reject:focus svg { fill: buttontext; }
+}
+
+.glue-cookie-notification-bar__accept:active, .glue-cookie-notification-bar=
+__reject:active { background-color: rgb(24, 90, 188); border: 1px solid tra=
+nsparent; box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 6=
+7, 0.15) 0px 2px 6px 2px; }
+
+@media (-ms-high-contrast:active), (forced-colors: active) {
+  .glue-cookie-notification-bar__accept:active, .glue-cookie-notification-b=
+ar__reject:active { forced-color-adjust: none; background: buttonface; bord=
+er-color: buttontext; color: buttontext; }
+  .glue-cookie-notification-bar__accept:active svg, .glue-cookie-notificati=
+on-bar__reject:active svg { fill: buttontext; }
+}
+
+.glue-cookie-notification-bar__accept:last-child { grid-column: span 2; }
+
+.glue-cookie-notification-bar-control[aria-hidden=3D"true"] { display: none=
+; }
+
+button.glue-cookie-notification-bar-control.glue-footer__link { appearance:=
+ none; border: 0px; border-radius: 4px; padding: 0px; }
+
+@media (-ms-high-contrast:active), (forced-colors: active) {
+  button.glue-cookie-notification-bar-control.glue-footer__link { color: li=
+nktext; }
+  button.glue-cookie-notification-bar-control.glue-footer__link:focus { out=
+line: transparent solid 2px; }
+}
+
+.glue-footer__global-links-list-item[aria-hidden=3D"true"], .h-c-footer__gl=
+obal-links-list-item[aria-hidden=3D"true"] { display: none; }
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://dartpad.dev/styles/cm-dartpad-light.css
+
+@charset "utf-8";
+
+.cm-s-dartpad span { font-family: "Roboto Mono", monospace; font-weight: 40=
+0; }
+
+.cm-s-dartpad .CodeMirror-matchingbracket { outline: rgb(96, 96, 96) solid =
+1px; color: rgb(165, 74, 120) !important; }
+
+.cm-s-dartpad .CodeMirror-selected { background: rgb(232, 232, 232) !import=
+ant; }
+
+.cm-s-dartpad .CodeMirror-gutters { border-right-width: medium; border-righ=
+t-style: none; border-right-color: currentcolor; background: rgb(255, 255, =
+255) !important; }
+
+.cm-s-dartpad .CodeMirror-foldgutter-open, .CodeMirror-foldgutter-folded { =
+color: rgb(208, 208, 210); }
+
+.cm-s-dartpad .CodeMirror-linenumber { color: rgb(208, 208, 210); }
+
+.cm-s-dartpad .CodeMirror-cursor { border-left: 1px solid rgb(74, 74, 74); =
+}
+
+.cm-s-dartpad .CodeMirror-cursors.CodeMirror-overwrite .CodeMirror-cursor {=
+ margin-top: 2px; width: auto; border-left-width: medium; border-left-style=
+: none; border-left-color: currentcolor; background-color: rgb(74, 74, 74);=
+ }
+
+.cm-s-dartpad { background-color: rgb(255, 255, 255); color: rgb(74, 74, 74=
+); }
+
+.cm-s-dartpad span.cm-builtin { color: rgb(74, 74, 74); }
+
+.cm-s-dartpad span.cm-comment { color: rgb(95, 99, 104); }
+
+.cm-s-dartpad span.cm-keyword { color: rgb(0, 122, 39); }
+
+.cm-s-dartpad span.cm-atom { color: rgb(47, 73, 96); }
+
+.cm-s-dartpad span.cm-variable { color: rgb(14, 22, 31); }
+
+.cm-s-dartpad span.cm-variable-2 { color: rgb(165, 74, 120); }
+
+.cm-s-dartpad span.cm-string { color: rgb(188, 0, 86); }
+
+.cm-s-dartpad span.cm-string-2 { color: rgb(152, 58, 179); }
+
+.cm-s-dartpad span.cm-number { color: rgb(0, 120, 109); }
+
+.cm-s-dartpad span.cm-attribute { color: rgb(14, 22, 31); }
+
+.cm-s-dartpad span.cm-qualifier { color: rgb(211, 41, 35); }
+
+.cm-s-dartpad span.cm-meta { color: rgb(0, 120, 109); }
+
+.cm-s-dartpad span.cm-header { color: rgb(14, 22, 31); }
+
+.cm-s-dartpad span.cm-operator { color: rgb(74, 74, 74); }
+
+.cm-s-dartpad span.cm-def { color: rgb(74, 74, 74); }
+
+.cm-s-dartpad span.cm-tag { color: rgb(0, 122, 39); }
+
+.cm-s-dartpad span.cm-property { color: rgb(165, 74, 120); }
+
+.CodeMirror-simplescroll-horizontal div, .CodeMirror-simplescroll-vertical =
+div { background: rgb(95, 99, 104); }
+
+.CodeMirror-scrollbar-filler, .CodeMirror-gutter-filler { background-color:=
+ rgb(255, 255, 255) !important; }
+
+.cm-s-dartpad .CodeMirror-foldmarker { background-color: rgb(82, 192, 155);=
+ color: rgb(0, 0, 0); cursor: pointer; font-weight: bold !important; }
+
+.cm-s-dartpad .CodeMirror-foldgutter { width: 0.7em; }
+
+.cm-s-dartpad .CodeMirror-foldgutter-open, .cm-s-dartpad .CodeMirror-foldgu=
+tter-folded { cursor: pointer; }
+
+.cm-s-dartpad .CodeMirror-foldgutter-open::after { content: "=E2=96=BE"; fo=
+nt-size: 18px; position: absolute; top: -4px; left: -2px; color: rgb(208, 2=
+08, 210); }
+
+.cm-s-dartpad .CodeMirror-foldgutter-folded::after { content: "=E2=96=B8"; =
+font-size: 18px; position: absolute; top: -4px; left: -2px; color: rgb(82, =
+192, 155); }
+
+.cm-s-dartpad span.CodeMirror-matchingtag { background-color: rgb(196, 196,=
+ 196); }
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://dartpad.dev/styles/cm-dartpad-dark.css
+
+@charset "utf-8";
+
+.cm-s-darkpad span { font-family: "Roboto Mono", monospace; font-weight: 40=
+0; }
+
+.cm-s-darkpad .CodeMirror-matchingbracket { outline: rgb(96, 96, 96) solid =
+1px; color: rgb(255, 45, 100) !important; }
+
+.cm-s-darkpad .CodeMirror-selected { background: rgb(35, 54, 77) !important=
+; }
+
+.cm-s-darkpad .CodeMirror-gutters { border-right-width: medium; border-righ=
+t-style: none; border-right-color: currentcolor; background: rgb(14, 22, 31=
+) !important; }
+
+.cm-s-darkpad .CodeMirror-foldgutter-open, .CodeMirror-foldgutter-folded { =
+color: rgb(144, 144, 144); }
+
+.cm-s-darkpad .CodeMirror-linenumber { color: rgb(144, 144, 144); }
+
+.cm-s-darkpad .CodeMirror-cursor { border-left: 1px solid white; }
+
+.cm-s-darkpad .CodeMirror-cursors.CodeMirror-overwrite .CodeMirror-cursor {=
+ margin-top: 2px; width: auto; border-left-width: medium; border-left-style=
+: none; border-left-color: currentcolor; background-color: rgba(255, 255, 2=
+55, 0.7); }
+
+.cm-s-darkpad { background-color: rgb(14, 22, 31); color: rgb(255, 255, 255=
+); }
+
+.cm-s-darkpad span.cm-builtin { color: rgb(255, 255, 255); }
+
+.cm-s-darkpad span.cm-comment { color: rgb(144, 156, 195); }
+
+.cm-s-darkpad span.cm-keyword { color: rgb(80, 225, 145); }
+
+.cm-s-darkpad span.cm-atom { color: rgb(255, 145, 110); }
+
+.cm-s-darkpad span.cm-variable { color: rgb(0, 210, 250); }
+
+.cm-s-darkpad span.cm-variable-2 { color: rgb(255, 145, 110); }
+
+.cm-s-darkpad span.cm-string { color: rgb(250, 85, 125); }
+
+.cm-s-darkpad span.cm-string-2 { color: rgb(255, 0, 250); }
+
+.cm-s-darkpad span.cm-number { color: rgb(144, 144, 144); }
+
+.cm-s-darkpad span.cm-attribute { color: rgb(0, 210, 250); }
+
+.cm-s-darkpad span.cm-qualifier { color: rgb(255, 155, 0); }
+
+.cm-s-darkpad span.cm-meta { color: rgb(144, 144, 144); }
+
+.cm-s-darkpad span.cm-header { color: rgb(0, 210, 250); }
+
+.cm-s-darkpad span.cm-operator { color: rgb(255, 255, 255); }
+
+.cm-s-darkpad span.cm-def { color: rgb(255, 255, 255); }
+
+.cm-s-darkpad span.cm-tag { color: rgb(80, 225, 145); }
+
+.cm-s-darkpad span.cm-property { color: rgb(255, 45, 100); }
+
+.CodeMirror-simplescroll-horizontal div, .CodeMirror-simplescroll-vertical =
+div { background: rgb(144, 144, 144); }
+
+#editor-host .CodeMirror-scrollbar-filler { background-color: rgb(14, 22, 3=
+1) !important; }
+
+.cm-s-darkpad .CodeMirror-foldmarker { background-color: rgb(82, 192, 155);=
+ color: rgb(0, 0, 0); cursor: pointer; font-weight: bold !important; }
+
+.cm-s-darkpad .CodeMirror-foldgutter { width: 0.7em; }
+
+.cm-s-darkpad .CodeMirror-foldgutter-open, .cm-s-darkpad .CodeMirror-foldgu=
+tter-folded { cursor: pointer; }
+
+.cm-s-darkpad .CodeMirror-foldgutter-open::after { content: "=E2=96=BE"; fo=
+nt-size: 18px; position: absolute; top: -4px; left: -2px; color: rgb(144, 1=
+44, 144); }
+
+.cm-s-darkpad .CodeMirror-foldgutter-folded::after { content: "=E2=96=B8"; =
+font-size: 18px; position: absolute; top: -4px; left: -2px; color: rgb(82, =
+192, 155); }
+
+.cm-s-darkpad span.CodeMirror-matchingtag { background-color: rgb(96, 96, 9=
+6); }
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://dartpad.dev/codemirror/css/codemirror.css
+
+@charset "utf-8";
+
+.CodeMirror { font-family: monospace; height: 300px; color: rgb(0, 0, 0); d=
+irection: ltr; }
+
+.CodeMirror-lines { padding: 4px 0px; }
+
+.CodeMirror pre.CodeMirror-line, .CodeMirror pre.CodeMirror-line-like { pad=
+ding: 0px 4px; }
+
+.CodeMirror-gutter-filler, .CodeMirror-scrollbar-filler { background-color:=
+ rgb(255, 255, 255); }
+
+.CodeMirror-gutters { border-right: 1px solid rgb(221, 221, 221); backgroun=
+d-color: rgb(247, 247, 247); white-space: nowrap; }
+
+.CodeMirror-linenumber { padding: 0px 3px 0px 5px; min-width: 20px; text-al=
+ign: right; color: rgb(153, 153, 153); white-space: nowrap; }
+
+.CodeMirror-guttermarker { color: rgb(0, 0, 0); }
+
+.CodeMirror-guttermarker-subtle { color: rgb(153, 153, 153); }
+
+.CodeMirror-cursor { border-left: 1px solid rgb(0, 0, 0); border-right-widt=
+h: medium; border-right-style: none; border-right-color: currentcolor; widt=
+h: 0px; }
+
+.CodeMirror div.CodeMirror-secondarycursor { border-left: 1px solid silver;=
+ }
+
+.cm-fat-cursor .CodeMirror-cursor { width: auto; background: rgb(119, 238, =
+119); border: 0px !important; }
+
+.cm-fat-cursor div.CodeMirror-cursors { z-index: 1; }
+
+.cm-fat-cursor .CodeMirror-line::selection, .cm-fat-cursor .CodeMirror-line=
+ > span::selection, .cm-fat-cursor .CodeMirror-line > span > span::selectio=
+n { background: 0px 0px; }
+
+.cm-fat-cursor { caret-color: transparent; }
+
+@-webkit-keyframes blink {=20
+  50% { background-color: transparent; }
+}
+
+@keyframes blink {=20
+  50% { background-color: transparent; }
+}
+
+.cm-tab { display: inline-block; text-decoration: inherit; }
+
+.CodeMirror-rulers { position: absolute; inset: -50px 0px 0px; overflow: hi=
+dden; }
+
+.CodeMirror-ruler { border-left: 1px solid rgb(204, 204, 204); top: 0px; bo=
+ttom: 0px; position: absolute; }
+
+.cm-s-default .cm-header { color: rgb(0, 0, 255); }
+
+.cm-s-default .cm-quote { color: rgb(0, 153, 0); }
+
+.cm-negative { color: rgb(221, 68, 68); }
+
+.cm-positive { color: rgb(34, 153, 34); }
+
+.cm-header, .cm-strong { font-weight: 700; }
+
+.cm-em { font-style: italic; }
+
+.cm-link { text-decoration: underline; }
+
+.cm-strikethrough { text-decoration: line-through; }
+
+.cm-s-default .cm-keyword { color: rgb(119, 0, 136); }
+
+.cm-s-default .cm-atom { color: rgb(34, 17, 153); }
+
+.cm-s-default .cm-number { color: rgb(17, 102, 68); }
+
+.cm-s-default .cm-def { color: rgb(0, 0, 255); }
+
+.cm-s-default .cm-variable-2 { color: rgb(0, 85, 170); }
+
+.cm-s-default .cm-type, .cm-s-default .cm-variable-3 { color: rgb(0, 136, 8=
+5); }
+
+.cm-s-default .cm-comment { color: rgb(170, 85, 0); }
+
+.cm-s-default .cm-string { color: rgb(170, 17, 17); }
+
+.cm-s-default .cm-string-2 { color: rgb(255, 85, 0); }
+
+.cm-s-default .cm-meta { color: rgb(85, 85, 85); }
+
+.cm-s-default .cm-qualifier { color: rgb(85, 85, 85); }
+
+.cm-s-default .cm-builtin { color: rgb(51, 0, 170); }
+
+.cm-s-default .cm-bracket { color: rgb(153, 153, 119); }
+
+.cm-s-default .cm-tag { color: rgb(17, 119, 0); }
+
+.cm-s-default .cm-attribute { color: rgb(0, 0, 204); }
+
+.cm-s-default .cm-hr { color: rgb(153, 153, 153); }
+
+.cm-s-default .cm-link { color: rgb(0, 0, 204); }
+
+.cm-s-default .cm-error { color: red; }
+
+.cm-invalidchar { color: red; }
+
+.CodeMirror-composing { border-bottom: 2px solid; }
+
+div.CodeMirror span.CodeMirror-matchingbracket { color: rgb(0, 187, 0); }
+
+div.CodeMirror span.CodeMirror-nonmatchingbracket { color: rgb(170, 34, 34)=
+; }
+
+.CodeMirror-matchingtag { background: rgba(255, 150, 0, 0.3); }
+
+.CodeMirror-activeline-background { background: rgb(232, 242, 255); }
+
+.CodeMirror { position: relative; overflow: hidden; background: rgb(255, 25=
+5, 255); }
+
+.CodeMirror-scroll { margin-bottom: -50px; margin-right: -50px; padding-bot=
+tom: 50px; height: 100%; outline: 0px; position: relative; z-index: 0; over=
+flow: scroll !important; }
+
+.CodeMirror-sizer { position: relative; border-right: 50px solid transparen=
+t; }
+
+.CodeMirror-gutter-filler, .CodeMirror-hscrollbar, .CodeMirror-scrollbar-fi=
+ller, .CodeMirror-vscrollbar { position: absolute; z-index: 6; display: non=
+e; outline: 0px; }
+
+.CodeMirror-vscrollbar { right: 0px; top: 0px; overflow: hidden scroll; }
+
+.CodeMirror-hscrollbar { bottom: 0px; left: 0px; overflow: scroll hidden; }
+
+.CodeMirror-scrollbar-filler { right: 0px; bottom: 0px; }
+
+.CodeMirror-gutter-filler { left: 0px; bottom: 0px; }
+
+.CodeMirror-gutters { position: absolute; left: 0px; top: 0px; min-height: =
+100%; z-index: 3; }
+
+.CodeMirror-gutter { white-space: normal; height: 100%; display: inline-blo=
+ck; vertical-align: top; margin-bottom: -50px; }
+
+.CodeMirror-gutter-wrapper { position: absolute; z-index: 4; background: 0p=
+x 0px !important; border-width: medium !important; border-style: none !impo=
+rtant; border-color: currentcolor !important; border-image: initial !import=
+ant; }
+
+.CodeMirror-gutter-background { position: absolute; top: 0px; bottom: 0px; =
+z-index: 4; }
+
+.CodeMirror-gutter-elt { position: absolute; cursor: default; z-index: 4; }
+
+.CodeMirror-gutter-wrapper ::selection { background-color: transparent; }
+
+.CodeMirror-lines { cursor: text; min-height: 1px; }
+
+.CodeMirror pre.CodeMirror-line, .CodeMirror pre.CodeMirror-line-like { bor=
+der-radius: 0px; border-width: 0px; background: 0px 0px; font-family: inher=
+it; font-size: inherit; margin: 0px; white-space: pre; overflow-wrap: norma=
+l; line-height: inherit; color: inherit; z-index: 2; position: relative; ov=
+erflow: visible; -webkit-tap-highlight-color: transparent; font-variant-lig=
+atures: contextual; }
+
+.CodeMirror-wrap pre.CodeMirror-line, .CodeMirror-wrap pre.CodeMirror-line-=
+like { overflow-wrap: break-word; white-space: pre-wrap; word-break: normal=
+; }
+
+.CodeMirror-linebackground { position: absolute; inset: 0px; z-index: 0; }
+
+.CodeMirror-linewidget { position: relative; z-index: 2; padding: 0.1px; }
+
+.CodeMirror-rtl pre { direction: rtl; }
+
+.CodeMirror-code { outline: 0px; }
+
+.CodeMirror-gutter, .CodeMirror-gutters, .CodeMirror-linenumber, .CodeMirro=
+r-scroll, .CodeMirror-sizer { box-sizing: content-box; }
+
+.CodeMirror-measure { position: absolute; width: 100%; height: 0px; overflo=
+w: hidden; visibility: hidden; }
+
+.CodeMirror-cursor { position: absolute; pointer-events: none; }
+
+.CodeMirror-measure pre { position: static; }
+
+div.CodeMirror-cursors { visibility: hidden; position: relative; z-index: 3=
+; }
+
+div.CodeMirror-dragcursors { visibility: visible; }
+
+.CodeMirror-focused div.CodeMirror-cursors { visibility: visible; }
+
+.CodeMirror-selected { background: rgb(217, 217, 217); }
+
+.CodeMirror-focused .CodeMirror-selected { background: rgb(215, 212, 240); =
+}
+
+.CodeMirror-crosshair { cursor: crosshair; }
+
+.CodeMirror-line::selection, .CodeMirror-line > span::selection, .CodeMirro=
+r-line > span > span::selection { background: rgb(215, 212, 240); }
+
+.cm-searching { background-color: rgba(255, 255, 0, 0.4); }
+
+.cm-force-border { padding-right: 0.1px; }
+
+@media print {
+  .CodeMirror div.CodeMirror-cursors { visibility: hidden; }
+}
+
+.cm-tab-wrap-hack::after { content: ""; }
+
+span.CodeMirror-selectedtext { background: 0px 0px; }
+
+.CodeMirror-lint-markers { width: 16px; }
+
+.CodeMirror-lint-tooltip { background-color: rgb(255, 255, 221); border: 1p=
+x solid rgb(0, 0, 0); border-radius: 4px; color: rgb(0, 0, 0); font-family:=
+ monospace; font-size: 10pt; overflow: hidden; padding: 2px 5px; position: =
+fixed; white-space: pre-wrap; z-index: 100; max-width: 600px; opacity: 0; t=
+ransition: opacity 0.4s; }
+
+.CodeMirror-lint-mark { background-position: left bottom; background-repeat=
+: repeat-x; }
+
+.CodeMirror-lint-mark-warning { background-image: url("data:image/png;base6=
+4,iVBORw0KGgoAAAANSUhEUgAAAAQAAAADCAYAAAC09K7GAAAAAXNSR0IArs4c6QAAAAZiS0dEA=
+P8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9sJFhQXEbhTg7YAAAAZdEVY=
+dENvbW1lbnQAQ3JlYXRlZCB3aXRoIEdJTVBXgQ4XAAAAMklEQVQI12NkgIIvJ3QXMjAwdDN+OaE=
+bysDA4MPAwNDNwMCwiOHLCd1zX07o6kBVGQEAKBANtobskNMAAAAASUVORK5CYII=3D"); }
+
+.CodeMirror-lint-mark-error { background-image: url("data:image/png;base64,=
+iVBORw0KGgoAAAANSUhEUgAAAAQAAAADCAYAAAC09K7GAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8=
+A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9sJDw4cOCW1/KIAAAAZdEVYdE=
+NvbW1lbnQAQ3JlYXRlZCB3aXRoIEdJTVBXgQ4XAAAAHElEQVQI12NggIL/DAz/GdA5/xkY/qPKM=
+DAwAADLZwf5rvm+LQAAAABJRU5ErkJggg=3D=3D"); }
+
+.CodeMirror-lint-marker { background-position: center center; background-re=
+peat: no-repeat; cursor: pointer; display: inline-block; height: 16px; widt=
+h: 16px; vertical-align: middle; position: relative; }
+
+.CodeMirror-lint-message { padding-left: 18px; background-position: left to=
+p; background-repeat: no-repeat; }
+
+.CodeMirror-lint-marker-warning, .CodeMirror-lint-message-warning { backgro=
+und-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAA=
+AAoLQ9TAAAANlBMVEX/uwDvrwD/uwD/uwD/uwD/uwD/uwD/uwD/uwD6twD/uwAAAADurwD2tQD7=
+uAD+ugAAAAD/uwDhmeTRAAAADHRSTlMJ8mN1EYcbmiixgACm7WbuAAAAVklEQVR42n3PUQqAIBB=
+FUU1LLc3u/jdbOJoW1P08DA9Gba8+YWJ6gNJoNYIBzAA2chBth5kLmG9YUoG0NHAUwFXwO9LuBQ=
+L1giCQb8gC9Oro2vp5rncCIY8L8uEx5ZkAAAAASUVORK5CYII=3D"); }
+
+.CodeMirror-lint-marker-error, .CodeMirror-lint-message-error { background-=
+image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoL=
+Q9TAAAAHlBMVEW7AAC7AACxAAC7AAC7AAAAAAC4AAC5AAD///+7AAAUdclpAAAABnRSTlMXnORS=
+iwCK0ZKSAAAATUlEQVR42mWPOQ7AQAgDuQLx/z8csYRmPRIFIwRGnosRrpamvkKi0FTIiMASR3h=
+hKW+hAN6/tIWhu9PDWiTGNEkTtIOucA5Oyr9ckPgAWm0GPBog6v4AAAAASUVORK5CYII=3D"); =
+}
+
+.CodeMirror-lint-marker-multiple { background-image: url("data:image/png;ba=
+se64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAHCAMAAADzjKfhAAAACVBMVEUAAAAAAAC/v7914k=
+yHAAAAAXRSTlMAQObYZgAAACNJREFUeNo1ioEJAAAIwmz/H90iFFSGJgFMe3gaLZ0od+9/AQZ0A=
+DosbYraAAAAAElFTkSuQmCC"); background-repeat: no-repeat; background-positio=
+n: right bottom; width: 100%; height: 100%; }
+
+.CodeMirror-lint-line-error { background-color: rgba(183, 76, 81, 0.08); }
+
+.CodeMirror-lint-line-warning { background-color: rgba(255, 211, 0, 0.1); }
+
+.CodeMirror-hints { position: absolute; z-index: 10; overflow: hidden auto;=
+ list-style: none; margin: 0px; padding: 2px; box-shadow: rgba(0, 0, 0, 0.2=
+) 2px 3px 5px; border-radius: 3px; border: 1px solid silver; background: rg=
+b(255, 255, 255); font-size: 90%; font-family: monospace; max-height: 20em;=
+ box-sizing: border-box; }
+
+.CodeMirror-hint { margin: 0px; padding: 0px 4px; border-radius: 2px; white=
+-space: pre; color: rgb(0, 0, 0); cursor: pointer; }
+
+li.CodeMirror-hint-active { background: rgb(0, 136, 255); color: rgb(255, 2=
+55, 255); }
+
+.CodeMirror-dialog { position: absolute; left: 0px; right: 0px; background:=
+ inherit; z-index: 15; padding: 0.1em 0.8em; overflow: hidden; color: inher=
+it; }
+
+.CodeMirror-dialog-top { border-bottom: 1px solid rgb(238, 238, 238); top: =
+0px; }
+
+.CodeMirror-dialog-bottom { border-top: 1px solid rgb(238, 238, 238); botto=
+m: 0px; }
+
+.CodeMirror-dialog input { border-width: medium; border-style: none; border=
+-color: currentcolor; border-image: initial; outline: 0px; background: 0px =
+0px; width: 20em; color: inherit; font-family: monospace; }
+
+.CodeMirror-dialog button { font-size: 70%; }
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://dartpad.dev/codemirror/codemirror.css
+
+@charset "utf-8";
+
+@import url("css/codemirror.css");
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://fonts.googleapis.com/css2?family=Roboto&family=Roboto+Mono&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; fon=
+t-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/=
+roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmZiArmlw.woff2=
+") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2=
+DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; fon=
+t-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/=
+roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmQiArmlw.woff2=
+") format("woff2"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, =
+U+2116; }
+
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; fon=
+t-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/=
+roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmYiArmlw.woff2=
+") format("woff2"); unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; fon=
+t-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/=
+roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmXiArmlw.woff2=
+") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, =
+U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; fon=
+t-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/=
+roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVnoiArmlw.woff2=
+") format("woff2"); unicode-range: U+302-303, U+305, U+307-308, U+310, U+31=
+2, U+315, U+31A, U+326-327, U+32C, U+32F-330, U+332-333, U+338, U+33A, U+34=
+6, U+34D, U+391-3A1, U+3A3-3A9, U+3B1-3C9, U+3D1, U+3D5-3D6, U+3F0-3F1, U+3=
+F4-3F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U=
++2057, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20D0-20DC, U+20E1, =
+U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+=
+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+22=
+16-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2=
+395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7,=
+ U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2=
+AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7F=
+F, U+1EE00-1EEFF; }
+
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; fon=
+t-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/=
+roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVn6iArmlw.woff2=
+") format("woff2"); unicode-range: U+1-C, U+E-1F, U+7F-9F, U+20DD-20E0, U+2=
+0E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+=
+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24=
+FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2=
+BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101=
+D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F0=
+00-1F0FF, U+1F100-1F1AD, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+=
+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+=
+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-=
+1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+=
+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F4=
+53, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF,=
+ U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+=
+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F5=
+12-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+=
+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC,=
+ U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC,=
+ U+1F700-1F7FF, U+1F800-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887,=
+ U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F900-1F90B, U+1F93B, U+1F9=
+46, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FA89,=
+ U+1FA8F-1FAC6, U+1FACE-1FADC, U+1FADF-1FAE9, U+1FAF0-1FAF8, U+1FB00-1FBFF;=
+ }
+
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; fon=
+t-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/=
+roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmbiArmlw.woff2=
+") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-1=
+69, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+=
+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; fon=
+t-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/=
+roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmaiArmlw.woff2=
+") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2=
+D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, =
+U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; fon=
+t-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/=
+roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiAo.woff2") =
+format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6,=
+ U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+=
+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Roboto Mono"; font-style: normal; font-weight: 4=
+00; font-display: swap; src: url("https://fonts.gstatic.com/s/robotomono/v3=
+1/L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_3vq_SeW4Ep0.woff2") format("woff2"); =
+unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+=
+FE2E-FE2F; }
+
+@font-face { font-family: "Roboto Mono"; font-style: normal; font-weight: 4=
+00; font-display: swap; src: url("https://fonts.gstatic.com/s/robotomono/v3=
+1/L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_3vq_QOW4Ep0.woff2") format("woff2"); =
+unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: "Roboto Mono"; font-style: normal; font-weight: 4=
+00; font-display: swap; src: url("https://fonts.gstatic.com/s/robotomono/v3=
+1/L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_3vq_R-W4Ep0.woff2") format("woff2"); =
+unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF=
+; }
+
+@font-face { font-family: "Roboto Mono"; font-style: normal; font-weight: 4=
+00; font-display: swap; src: url("https://fonts.gstatic.com/s/robotomono/v3=
+1/L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_3vq_S-W4Ep0.woff2") format("woff2"); =
+unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF=
+-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Roboto Mono"; font-style: normal; font-weight: 4=
+00; font-display: swap; src: url("https://fonts.gstatic.com/s/robotomono/v3=
+1/L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_3vq_SuW4Ep0.woff2") format("woff2"); =
+unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304=
+, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,=
+ U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Roboto Mono"; font-style: normal; font-weight: 4=
+00; font-display: swap; src: url("https://fonts.gstatic.com/s/robotomono/v3=
+1/L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_3vq_ROW4.woff2") format("woff2"); uni=
+code-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304=
+, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215=
+, U+FEFF, U+FFFD; }
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-12d6b0aa-5e55-4a37-9522-4ceba4a0f991@mhtml.blink
+
+@charset "utf-8";
+
+flutter-view flt-scene-host { font: 14px sans-serif; }
+
+flutter-view flt-semantics input[type=3D"range"] { appearance: none; width:=
+ 100%; position: absolute; border-width: medium; border-style: none; border=
+-color: currentcolor; border-image: initial; inset: 0px; }
+
+flutter-view input::selection { background-color: transparent; }
+
+flutter-view textarea::selection { background-color: transparent; }
+
+flutter-view flt-semantics input, flutter-view flt-semantics textarea, flut=
+ter-view flt-semantics [contenteditable=3D"true"] { caret-color: transparen=
+t; }
+
+flutter-view .flt-text-editing::placeholder { opacity: 0; }
+
+flutter-view:focus { outline: rgb(0, 0, 0) none 0px; }
+
+flutter-view .transparentTextEditing:-webkit-autofill, flutter-view .transp=
+arentTextEditing:-webkit-autofill:hover, flutter-view .transparentTextEditi=
+ng:-webkit-autofill:focus, flutter-view .transparentTextEditing:-webkit-aut=
+ofill:active { opacity: 0 !important; }
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-43585995-4f11-405c-a8de-5ad236352a17@mhtml.blink
+
+@charset "utf-8";
+
+.CodeMirror { height: 100%; }
+
+.squiggle-info { border-bottom: 2px solid rgb(126, 167, 216); }
+
+.squiggle-warning { border-bottom: 2px solid rgb(217, 208, 119); }
+
+.squiggle-error { border-bottom: 2px solid rgb(239, 83, 80); }
+
+.squiggle-deprecation { text-decoration: line-through 10%; }
+
+.CodeMirror-simplescroll-horizontal div, .CodeMirror-simplescroll-vertical =
+div { position: absolute; box-sizing: border-box; border-radius: 4px; }
+
+.CodeMirror-simplescroll-horizontal, .CodeMirror-simplescroll-vertical { po=
+sition: absolute; z-index: 6; }
+
+.CodeMirror-simplescroll-horizontal { bottom: 0px; left: 0px; height: 9px; =
+}
+
+.CodeMirror-simplescroll-horizontal div { bottom: 0px; height: 100%; }
+
+.CodeMirror-simplescroll-vertical { right: 0px; top: 0px; width: 9px; }
+
+.CodeMirror-simplescroll-vertical div { right: 0px; width: 100%; }
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/html
+Content-ID: <frame-CD466A4334753D132EB2BBDE186177B8@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://dartpad.dev/frame.html
+
+<!DOCTYPE html><!-- Copyright (c) 2023, the Dart project authors.  Please s=
+ee the AUTHORS file
+     for details. All rights reserved. Use of this source code is governed =
+by a
+     BSD-style license that can be found in the LICENSE file. --><html lang=
+=3D"en-US"><head><meta http-equiv=3D"Content-Type" content=3D"text/html; ch=
+arset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-2=
+eb84f9e-9885-4d34-8e3c-c2d5b6a2f8f9@mhtml.blink" /><link rel=3D"stylesheet"=
+ type=3D"text/css" href=3D"cid:css-9ba5f2f1-1f1f-4d2f-bef1-50e63336b33c@mht=
+ml.blink" />
+ =20
+  <title></title>
+ =20
+ =20
+ =20
+ =20
+<meta name=3D"generator" content=3D"Flutter"><meta flt-viewport=3D"" name=
+=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.0, maximum=
+-scale=3D1.0, user-scalable=3Dno"><meta id=3D"flutterweb-theme" name=3D"the=
+me-color" content=3D"rgba(0,0,0,0)"></head>
+
+<body flt-embedding=3D"full-page" flt-renderer=3D"canvaskit" flt-build-mode=
+=3D"debug" spellcheck=3D"false" style=3D"position: fixed; inset: 0px; overf=
+low: hidden; padding: 0px; margin: 0px; user-select: none; touch-action: no=
+ne;"><flt-semantics-placeholder role=3D"button" aria-live=3D"polite" tabind=
+ex=3D"0" aria-label=3D"Enable accessibility" style=3D"position: absolute; l=
+eft: -1px; top: -1px; width: 1px; height: 1px;"></flt-semantics-placeholder=
+>
+
+
+
+<p aria-hidden=3D"true" style=3D"position: fixed; bottom: 100%; visibility:=
+ hidden; opacity: 0; pointer-events: none; width: auto; height: auto; white=
+-space: nowrap; line-height: 9999px; letter-spacing: 9999px; word-spacing: =
+9999px; margin: 0px 0px 9999px;">flutter typography measurement</p><flt-ann=
+ouncement-host><flt-announcement-polite aria-live=3D"polite" style=3D"posit=
+ion: fixed; overflow: hidden; transform: translate(-99999px, -99999px); wid=
+th: 1px; height: 1px;"></flt-announcement-polite><flt-announcement-assertiv=
+e aria-live=3D"assertive" style=3D"position: fixed; overflow: hidden; trans=
+form: translate(-99999px, -99999px); width: 1px; height: 1px;"></flt-announ=
+cement-assertive></flt-announcement-host><flutter-view flt-view-id=3D"0" ta=
+bindex=3D"-1" style=3D"position: absolute; inset: 0px; width: 748px; height=
+: 610px;"><flt-glass-pane><template shadowmode=3D"open"><flt-scene-host sty=
+le=3D"pointer-events: none;"><flt-scene><flt-canvas-container><canvas aria-=
+hidden=3D"true" width=3D"935" height=3D"763" style=3D"position: absolute; w=
+idth: 748px; height: 610.4px;"></canvas></flt-canvas-container></flt-scene>=
+</flt-scene-host></template></flt-glass-pane><flt-text-editing-host></flt-t=
+ext-editing-host><flt-semantics-host style=3D"position: absolute; transform=
+-origin: 0px 0px 0px; transform: scale(0.8);"></flt-semantics-host></flutte=
+r-view></body></html>
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-9ba5f2f1-1f1f-4d2f-bef1-50e63336b33c@mhtml.blink
+
+@charset "utf-8";
+
+flutter-view flt-scene-host { font: 14px sans-serif; }
+
+flutter-view flt-semantics input[type=3D"range"] { appearance: none; width:=
+ 100%; position: absolute; border-width: medium; border-style: none; border=
+-color: currentcolor; border-image: initial; inset: 0px; }
+
+flutter-view input::selection { background-color: transparent; }
+
+flutter-view textarea::selection { background-color: transparent; }
+
+flutter-view flt-semantics input, flutter-view flt-semantics textarea, flut=
+ter-view flt-semantics [contenteditable=3D"true"] { caret-color: transparen=
+t; }
+
+flutter-view .flt-text-editing::placeholder { opacity: 0; }
+
+flutter-view:focus { outline: rgb(0, 0, 0) none 0px; }
+
+flutter-view .transparentTextEditing:-webkit-autofill, flutter-view .transp=
+arentTextEditing:-webkit-autofill:hover, flutter-view .transparentTextEditi=
+ng:-webkit-autofill:focus, flutter-view .transparentTextEditing:-webkit-aut=
+ofill:active { opacity: 0 !important; }
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-2eb84f9e-9885-4d34-8e3c-c2d5b6a2f8f9@mhtml.blink
+
+@charset "utf-8";
+
+body { font-size: 12pt; margin: 0px; padding: 0px; }
+
+h2 { margin-top: 0px; }
+------MultipartBoundary--9S5Tsyi7gEobEXOuJXoQwqQVRpqaRaaOgE2VdurdlA------
